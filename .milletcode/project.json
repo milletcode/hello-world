@@ -1,0 +1,17 @@
+{
+  "name": "demo",
+  "app_type": "web",
+  "description": "启动端口为 8080， 启动host 为 0.0.0.0 ，vite.config.js 白名单为 *.milletcode.cn 和 *.milletcode.com\n\n暂时先只做前端部分。",
+  "languages": {
+    "backend": "golang",
+    "frontend": "svelte",
+    "style": "tailwindcss"
+  },
+  "ports": {
+    "frontend": 8080,
+    "backend": 3000
+  },
+  "notes": "暂时先只做前端部分，backend/ 目录待开发",
+  "created_at": "2026-11-17T15:18:00Z",
+  "version": "0.1.0"
+}
